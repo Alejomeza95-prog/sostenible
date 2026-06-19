@@ -1,0 +1,6 @@
+{
+  "name": "ECO-LOMBIA",
+  "description": "Explorador interactivo de paramos, nevados, reservas naturales y zonas de exploración petrolera categorizadas por impacto ambiental.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Leaflet Dark Mode Map Inversion to blend with the slate-950 background */
+.leaflet-container {
+  background: #020617 !important; /* bg-slate-950 or darker */
+}
+
+/* Invert colors of map tiles, preserve hues somewhat to make it a dark map */
+.leaflet-layer {
+  filter: invert(100%) hue-rotate(180deg) brightness(85%) contrast(110%);
+}
+
+/* Custom dark styling for the Leaflet popup bubbles */
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: rgba(15, 23, 42, 0.95) !important; /* slate-900 with transparency */
+  backdrop-filter: blur(8px);
+  border: 1px solid #334155; /* slate-700 */
+  color: #e2e8f0 !important; /* slate-200 */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5) !important;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+}
